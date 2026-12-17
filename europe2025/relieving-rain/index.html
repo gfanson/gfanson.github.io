@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Family Blog - Grace Fanson</title>
+    <link rel="icon" type="image/png" sizes="67x67" href="/assets/images/general/logo-large.png">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <a href="/">
+                    <img src="/assets/images/general/logo-large.png"
+                </a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/research/">Research</a></li>
+                    <li><a href="/fieldwork/">Field Work</a></li>
+                    
+                    <li><a href="/assets/pdfs/CV.pdf">CV</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        
+
+
+
+
+
+<div id="password-gate" hidden>
+    <h1>This post is password protected.</h1>
+    <form id="password-form">
+        <input type="text" name="username" value="family blog" autocomplete="username" hidden>
+        <input type="password" id="password-input" placeholder="Enter password" autocomplete="current-password">
+        <button type="submit">Enter</button>
+    </form>
+    <p id="error-message"></p>
+</div>
+<script src="/assets/js/blog-lock.js" defer></script>
+
+
+<div id="blog-protected">
+<script type="application/json" id="blog-payload">{"v":1,"kdf":"PBKDF2-SHA256","iter":600000,"salt":"z/I+qPsVcuHwW9Ubaoxr5A==","data":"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"}</script>
+</div>
+
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Grace Fanson</p>
+    </footer>
+</body>
+</html>
